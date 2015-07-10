@@ -1,5 +1,5 @@
-Rails 4
+# Rails 4
 
-HOWTO Create Generate an Application
+## HOWTO Create Generate an Application
 
     rails new <short app name>
