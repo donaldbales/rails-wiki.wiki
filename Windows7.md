@@ -9,10 +9,11 @@ https://nodejs.org/
 ##Installing SQLite3 STandalone on Windows 7
 * http://www.sqlite.org/howtocompile.html
 * http://www.sqlite.org/download.html
-* * sqlite-doc-3081002.zip
-* * sqlite-amalgamation-3081002.zip
 
-mkdir \Sqlite3
+* sqlite-doc-3081002.zip
+* sqlite-amalgamation-3081002.zip
+
+`mkdir C:\Sqlite3`
 
 Unzip the downloaded files to C:\Sqlite3
 
