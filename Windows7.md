@@ -22,12 +22,12 @@ For Rails 4.2.x you'll need to use Node.js for the underlying JavaScript engine
 * Install Rails by creating working directory, opening a command prompt, then executing `gem install rails`
 * When you go `rails new <short app name>` it will build Sqlite3
 * Add the following to Gemfile in you new rails app, then run `bundle install`
-    
-    
+
+
     gem 'node', '~> 0.0.2'
 
 * Find runtimes.rb in your Ruby distribution and comment out the use of JScript
-    
+
 
     C:\Ruby21-x64\lib\ruby\gems\2.1.0\gems\execjs-2.5.2\lib\execjs\runtimes.rb
 
