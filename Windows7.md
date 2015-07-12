@@ -1,12 +1,37 @@
 #Installing on Windows7
+#Overview
+For Rails 4.2.x you'll need to use Node.js for the underlying JavaScript engine
+
+
+##Links
+* Node.js (https://nodejs.org/)
+* Ruby (http://rubyinstaller.org/downloads/)
+
 
 ##Downloads
+* Node.js (https://nodejs.org/dist/v0.12.7/x64/node-v0.12.7-x64.msi)
+* MingW64 (http://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-64-4.7.2-20130224-1432-sfx.exe)
+* Ruby 2.1 (http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.1.6-x64.exe)
 
-https://nodejs.org/
 
+##Installation
+* Install Node.js using the downloaded Windows installer: `node-v0.12.7-x64.msi`
+* Install MingW64 (https://github.com/oneclick/rubyinstaller/wiki/Development-Kit)
+* Install Ruby 2.1 using the self-extract zip: `rubyinstaller-2.1.6-x64.exe`
+* Bind the MingW64 compiler to Ruby 2.1 by executing `ruby dk.rb init` and `ruby dk.rb install`
+* Install Rails by creating working directory, opening a command prompt, then executing `gem install rails`
+* When you go `rails new <short app name>` it will build Sqlite3
+* Add the following to Gemfile in you new rails app, then run `bundle install`
 
+    gem 'node', '~> 0.0.2'
 
-##Installing SQLite3 STandalone on Windows 7
+* Find runtimes.rb in your Ruby distribution and comment out the use of JScript
+
+    C:\Ruby21-x64\lib\ruby\gems\2.1.0\gems\execjs-2.5.2\lib\execjs\runtimes.rb
+
+* run `rails server` to start up the development server
+
+##Installing SQLite3 Standalone
 * http://www.sqlite.org/howtocompile.html
 * http://www.sqlite.org/download.html
 
