@@ -7,6 +7,7 @@
 * http://www.railsdetectives.com/blogs/how-using-rails-best-practices-increases-the-performance-of-your-systems-
 * http://loudcoding.com/posts/ruby-and-rails-code-style-and-best-practices/
 * https://blog.engineyard.com/2009/15-expert-tips-for-using-cucumber
+* https://kpumuk.info/ruby-on-rails/my-top-7-rspec-best-practices/
 
 ## HOWTO Create Generate an Application
 
