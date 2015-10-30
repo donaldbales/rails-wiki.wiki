@@ -27,3 +27,4 @@
 * https://developers.openshift.com/en/ruby-deploying-rails.html
 * https://devcenter.heroku.com/articles/getting-started-with-rails4
 * https://gorails.com/deploy/ubuntu/14.04
+* https://www.digitalocean.com/community/tutorials/deploying-a-rails-app-on-ubuntu-14-04-with-capistrano-nginx-and-puma
