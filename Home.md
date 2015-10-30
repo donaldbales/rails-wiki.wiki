@@ -26,3 +26,4 @@
 * http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_Ruby_rails.html
 * https://developers.openshift.com/en/ruby-deploying-rails.html
 * https://devcenter.heroku.com/articles/getting-started-with-rails4
+* https://gorails.com/deploy/ubuntu/14.04
