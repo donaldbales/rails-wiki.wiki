@@ -18,3 +18,4 @@
 ## HOWTO Deploy an Application
 * http://robmclarty.com/blog/how-to-deploy-a-rails-4-app-with-git-and-capistrano
 * http://rubyonrails.org/deploy/
+* https://www.digitalocean.com/community/tutorials/how-to-deploy-a-rails-app-with-passenger-and-apache-on-ubuntu-14-04
