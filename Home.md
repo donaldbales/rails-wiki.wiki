@@ -11,6 +11,9 @@
 * https://infinum.co/the-capsized-eight/articles/top-8-tools-for-ruby-on-rails-code-optimization-and-cleanup
 * http://technology.customink.com/blog/2015/06/22/rails-multi-database-best-practices-roundup/
 
+## Gems
+* https://rubygems.org/gems/extjs-rails/versions/4.1.0
+
 ## References
 * https://www.railstutorial.org/book/beginning
 
