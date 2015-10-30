@@ -5,6 +5,7 @@
 * https://netguru.co/blog/simplest-security-best-practices-for-servers-hosting-ruby-on-rails-apps
 * http://www.devinterface.com/blog/en/2010/06/rails-best-practices-1-fat-model-skinny-controller/
 * http://www.railsdetectives.com/blogs/how-using-rails-best-practices-increases-the-performance-of-your-systems-
+* http://loudcoding.com/posts/ruby-and-rails-code-style-and-best-practices/
 
 ## HOWTO Create Generate an Application
 
