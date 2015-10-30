@@ -21,3 +21,4 @@
 * https://www.digitalocean.com/community/tutorials/how-to-deploy-a-rails-app-with-passenger-and-apache-on-ubuntu-14-04
 * http://www.sitepoint.com/deploying-a-rails-application/
 * http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_Ruby_rails.html
+* https://developers.openshift.com/en/ruby-deploying-rails.html
