@@ -14,3 +14,6 @@
 ## HOWTO Create Generate an Application
 
     rails new <short app name>
+
+## HOWTO Deploy an Application
+* http://robmclarty.com/blog/how-to-deploy-a-rails-4-app-with-git-and-capistrano
