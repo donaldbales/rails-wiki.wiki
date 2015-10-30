@@ -8,6 +8,7 @@
 * http://loudcoding.com/posts/ruby-and-rails-code-style-and-best-practices/
 * https://blog.engineyard.com/2009/15-expert-tips-for-using-cucumber
 * https://kpumuk.info/ruby-on-rails/my-top-7-rspec-best-practices/
+* https://infinum.co/the-capsized-eight/articles/top-8-tools-for-ruby-on-rails-code-optimization-and-cleanup
 
 ## HOWTO Create Generate an Application
 
