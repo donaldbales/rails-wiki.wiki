@@ -6,6 +6,7 @@
 * http://www.devinterface.com/blog/en/2010/06/rails-best-practices-1-fat-model-skinny-controller/
 * http://www.railsdetectives.com/blogs/how-using-rails-best-practices-increases-the-performance-of-your-systems-
 * http://loudcoding.com/posts/ruby-and-rails-code-style-and-best-practices/
+* https://blog.engineyard.com/2009/15-expert-tips-for-using-cucumber
 
 ## HOWTO Create Generate an Application
 
