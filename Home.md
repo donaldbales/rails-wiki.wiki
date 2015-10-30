@@ -11,6 +11,9 @@
 * https://infinum.co/the-capsized-eight/articles/top-8-tools-for-ruby-on-rails-code-optimization-and-cleanup
 * http://technology.customink.com/blog/2015/06/22/rails-multi-database-best-practices-roundup/
 
+## References
+* https://www.railstutorial.org/book/beginning
+
 ## HOWTO Create Generate an Application
 
     rails new <short app name>
