@@ -13,6 +13,7 @@
 
 ## Certification???
 * http://blog.pluralsight.com/top-7-programming-language-certifications
+* http://www.informit.com/blogs/blog.aspx?uk=Ruby-Certifications
 * https://www.coursera.org/specializations/ruby-on-rails
 * http://www.pluralsight.com/signup/?v=b
 * http://www.ruby.or.jp/en/
