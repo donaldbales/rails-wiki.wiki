@@ -14,6 +14,7 @@
 ## Certification???
 * https://www.coursera.org/specializations/ruby-on-rails
 * http://www.pluralsight.com/signup/?v=b
+* http://www.ruby.or.jp/en/
 
 ## Gems
 * https://rubygems.org/gems/extjs-rails/versions/4.1.0
