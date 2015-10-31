@@ -12,6 +12,7 @@
 * http://technology.customink.com/blog/2015/06/22/rails-multi-database-best-practices-roundup/
 
 ## Certification???
+* http://blog.pluralsight.com/top-7-programming-language-certifications
 * https://www.coursera.org/specializations/ruby-on-rails
 * http://www.pluralsight.com/signup/?v=b
 * http://www.ruby.or.jp/en/
